@@ -323,7 +323,7 @@ def _fit_backscatter(omega_zs: ND64, omega_ics: ND64, config: Config) -> tuple[N
             if not solution.success:
                 continue
             else:
-                loss = 1000000 * np.mean(solution.fun ** 2)  # f_scale free compare
+                loss = 100. np.mean(solution.fun ** 2)  # f_scale free compare
                 if loss < min_loss:
                     best_fit, min_loss = solution, loss
         if best_fit is None:
