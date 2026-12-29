@@ -97,8 +97,6 @@ The scores are written to `dataset_research/results/<dataset>/<dataset>_detectio
 - **sharks1:** 20 drone images from the Kaggle Drone Shark Detection Dataset, linear 16-bit, with shark boxes in `sharks1.csv`.
 - **sharks2:** 100 frames from a Roboflow shark dataset (1920 × 1080 JPEG). Each frame has a whole shark that YOLOE finds, and is cropped, in its own pixels and 16:9 shape, so that the shark spans at least 30 % of the crop's width or height. The crops are linear 16-bit, with shark boxes in `sharks2.csv`.
 
-**Note:** the range maps of the drone sets are synthetic. Each one comes from the camera height, tilt and field of view, a refracted ray per pixel, and a sea floor shaped with Perlin noise. For sharks2, the camera height is set so that the shark is 2.5 m long, over 3 m of water, seen straight down with a 70° field of view. The sharks themselves get the floor's range. Part 2 therefore tests how Sea-thru behaves on these scenes, not on measured ranges. To remake the range maps of a set from its `range_properties.csv` (one row of parameters per image):
-
 ```bash
 python dataset_research/make_range_maps.py --csv dataset_research/sharks1/range_properties.csv \
        --out dataset_research/sharks1/depth --preview preview.png
