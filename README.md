@@ -4,16 +4,21 @@ Course project, Tel-Hai University. NathanEl Mark, December 2026.
 
 A Python implementation of Sea-thru (Akkaynak & Treibitz, CVPR 2019), tested in two parts:
 
-1. **Part 1:** the Sea-thru RGBD dataset, scored by the colour-chart error ψ.
+1. **Part 1:** the Sea-thru RGBD dataset, scored by the color-chart error ψ.
 2. **Part 2:** drone images of sharks seen through the sea surface, scored by an open-vocabulary detector (YOLOE).
+
+## Report and presentation
+
+[`docs/`](docs/) folder holds the full report, *report.pdf*, and the presentation slides (PPTX).
 
 ## Project layout
 
 ```
 project/
+├── docs/                   project report (PDF) and presentation slides (PPTX)
 ├── seathru.py              Sea-thru method: SeaThru(rgb_image, range_image, config) -> 16-bit sRGB image
 ├── detection.py            YOLOE detector (ObjectDetection)
-├── main.py                 Part 1: Sea-thru on the Sea-thru dataset (show, export and evaluate)
+├── main.py                 Part 1: Sea-thru on the Sea-thru dataset; show, export and evaluate ψ
 ├── research.py             Part 2: Sea-thru on the drone sets, scored by YOLOE detection
 ├── yoloe-11m-seg.pt        YOLOE weights (Part 2)
 ├── yoloe-11s-seg.pt        YOLOE weights, not used by the current code
@@ -22,8 +27,8 @@ project/
 │   ├── linearPNG/          linear 16-bit images, <name>.png
 │   ├── depth/              range maps [m], depth<name>.tif
 │   ├── results/            recovered images (main.py --export)
-│   ├── charts.json         chart corners and gray-patch centres of every image from linearPNG
-│   ├── eval.py             'psi' of every chart, located using data from charts.json
+│   ├── charts.json         colour-chart corners and grey-patch centres of every image
+│   ├── eval.py             ψ of every chart, from charts.json
 │   └── README.txt          Sea-thru dataset description
 └── dataset_research/
     ├── sharks1/            linearPNG/, depth/, sharks1.csv (shark boxes)
@@ -118,17 +123,3 @@ or endorsed by the paper's authors.
   (licence CC BY-NC-SA 4.0).
 - sharks1: Kaggle Drone Shark Detection Dataset. sharks2: Roboflow Universe (CC BY 4.0). See Credits.
 - YOLOE weights and the MobileCLIP text encoder download automatically on first use.
-
-## License
-Code: MIT, © 2026 NathanEl Mark (see `LICENSE`). Part 2 uses Ultralytics YOLOE, which is licensed under
-AGPL-3.0; the MobileCLIP weights are under Apple's own licence. Datasets keep their own licences.
-
-If you use this code, please cite the original paper:
-
-    @InProceedings{Akkaynak_2019_CVPR,
-      author    = {Akkaynak, Derya and Treibitz, Tali},
-      title     = {Sea-Thru: A Method for Removing Water From Underwater Images},
-      booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-      year      = {2019},
-      pages     = {1682-1691}
-    }
