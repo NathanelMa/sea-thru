@@ -1,0 +1,511 @@
+################################################################################
+sharks2: 001_2616
+################################################################################
+dataset=sharks2 name=001_2616 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.742 score_before=0.742 cnr_before=3.985 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.245 score_after=0.245 cnr_after=2.460
+
+################################################################################
+sharks2: 002_v2_frame384
+################################################################################
+dataset=sharks2 name=002_v2_frame384 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.768 score_before=0.768 cnr_before=4.530 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.440 score_after=0.440 cnr_after=3.002
+
+################################################################################
+sharks2: 003_v6_frame158
+################################################################################
+dataset=sharks2 name=003_v6_frame158 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.715 score_before=0.715 cnr_before=3.774 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.062 cnr_after=3.141
+
+################################################################################
+sharks2: 004_v6_frame182
+################################################################################
+dataset=sharks2 name=004_v6_frame182 step=3 objects=1 detections_before=3 matched_before=1 recall_before=1.000 precision_before=0.333 conf_before=0.510 score_before=0.510 cnr_before=3.654 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.179 score_after=0.179 cnr_after=2.950
+
+################################################################################
+sharks2: 005_v6_frame222
+################################################################################
+dataset=sharks2 name=005_v6_frame222 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.751 score_before=0.751 cnr_before=3.583 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.165 score_after=0.165 cnr_after=2.713
+
+################################################################################
+sharks2: 006_v6_frame258
+################################################################################
+dataset=sharks2 name=006_v6_frame258 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.855 score_before=0.855 cnr_before=2.849 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.252 score_after=0.252 cnr_after=2.201
+
+################################################################################
+sharks2: 007_1032
+################################################################################
+dataset=sharks2 name=007_1032 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.823 score_before=0.823 cnr_before=3.416 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.065 cnr_after=2.731
+
+################################################################################
+sharks2: 008_1034
+################################################################################
+dataset=sharks2 name=008_1034 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.692 score_before=0.692 cnr_before=3.706 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.297 score_after=0.297 cnr_after=2.942
+
+################################################################################
+sharks2: 009_1036
+################################################################################
+dataset=sharks2 name=009_1036 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.640 score_before=0.640 cnr_before=3.814 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.315 score_after=0.315 cnr_after=2.944
+
+################################################################################
+sharks2: 010_1038
+################################################################################
+dataset=sharks2 name=010_1038 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.734 score_before=0.734 cnr_before=3.868 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.266 score_after=0.266 cnr_after=2.953
+
+################################################################################
+sharks2: 011_1058
+################################################################################
+dataset=sharks2 name=011_1058 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.840 score_before=0.840 cnr_before=2.681 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.116 score_after=0.116 cnr_after=2.311
+
+################################################################################
+sharks2: 012_2956
+################################################################################
+dataset=sharks2 name=012_2956 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.723 score_before=0.723 cnr_before=3.151 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.322 score_after=0.322 cnr_after=2.882
+
+################################################################################
+sharks2: 013_2968
+################################################################################
+dataset=sharks2 name=013_2968 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.667 score_before=0.667 cnr_before=3.149 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.396 score_after=0.396 cnr_after=2.162
+
+################################################################################
+sharks2: 014_764
+################################################################################
+dataset=sharks2 name=014_764 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.751 score_before=0.751 cnr_before=2.935 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.164 score_after=0.164 cnr_after=1.711
+
+################################################################################
+sharks2: 015_7728
+################################################################################
+dataset=sharks2 name=015_7728 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.689 score_before=0.689 cnr_before=4.300 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.493 score_after=0.493 cnr_after=4.542
+
+################################################################################
+sharks2: 016_824
+################################################################################
+dataset=sharks2 name=016_824 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.760 score_before=0.760 cnr_before=2.524 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.256 score_after=0.256 cnr_after=1.954
+
+################################################################################
+sharks2: 017_2780
+################################################################################
+dataset=sharks2 name=017_2780 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.684 score_before=0.684 cnr_before=4.022 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.645
+
+################################################################################
+sharks2: 018_2754
+################################################################################
+dataset=sharks2 name=018_2754 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.511 score_before=0.511 cnr_before=4.036 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.107 score_after=0.107 cnr_after=2.823
+
+################################################################################
+sharks2: 019_2808
+################################################################################
+dataset=sharks2 name=019_2808 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.623 score_before=0.623 cnr_before=2.746 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.169 score_after=0.169 cnr_after=2.302
+
+################################################################################
+sharks2: 020_2810
+################################################################################
+FAILED TO RECOVER 020_2810
+
+################################################################################
+sharks2: 021_2672
+################################################################################
+dataset=sharks2 name=021_2672 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.776 score_before=0.776 cnr_before=3.070 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.063 cnr_after=1.870
+
+################################################################################
+sharks2: 022_2656
+################################################################################
+dataset=sharks2 name=022_2656 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.701 score_before=0.701 cnr_before=3.194 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.293 score_after=0.293 cnr_after=2.165
+
+################################################################################
+sharks2: 023_2896
+################################################################################
+dataset=sharks2 name=023_2896 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.713 score_before=0.713 cnr_before=3.078 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.330 score_after=0.330 cnr_after=2.573
+
+################################################################################
+sharks2: 024_7778
+################################################################################
+dataset=sharks2 name=024_7778 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.680 score_before=0.680 cnr_before=2.681 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.317 score_after=0.317 cnr_after=2.470
+
+################################################################################
+sharks2: 025_2580
+################################################################################
+dataset=sharks2 name=025_2580 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.672 score_before=0.672 cnr_before=3.729 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.104 score_after=0.104 cnr_after=2.230
+
+################################################################################
+sharks2: 026_7786
+################################################################################
+dataset=sharks2 name=026_7786 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.761 score_before=0.761 cnr_before=3.164 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.276 score_after=0.276 cnr_after=2.564
+
+################################################################################
+sharks2: 027_7808
+################################################################################
+dataset=sharks2 name=027_7808 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.624 score_before=0.624 cnr_before=4.344 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.262 score_after=0.262 cnr_after=3.432
+
+################################################################################
+sharks2: 028_v2_frame45
+################################################################################
+FAILED TO RECOVER 028_v2_frame45
+
+################################################################################
+sharks2: 029_v6_frame16
+################################################################################
+dataset=sharks2 name=029_v6_frame16 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.505 score_before=0.505 cnr_before=4.802 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.057 cnr_after=3.374
+
+################################################################################
+sharks2: 030_1088
+################################################################################
+dataset=sharks2 name=030_1088 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.162 score_before=0.162 cnr_before=1.010 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.313 score_after=0.313 cnr_after=1.263
+
+################################################################################
+sharks2: 031_7644
+################################################################################
+dataset=sharks2 name=031_7644 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.262 score_before=0.262 cnr_before=3.912 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.066 cnr_after=3.475
+
+################################################################################
+sharks2: 032_2372
+################################################################################
+dataset=sharks2 name=032_2372 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.664 score_before=0.664 cnr_before=3.445 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.413
+
+################################################################################
+sharks2: 033_2124
+################################################################################
+dataset=sharks2 name=033_2124 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.720 score_before=0.720 cnr_before=3.598 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.065 cnr_after=4.034
+
+################################################################################
+sharks2: 034_4298
+################################################################################
+dataset=sharks2 name=034_4298 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.242 score_before=0.242 cnr_before=4.026 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.782
+
+################################################################################
+sharks2: 035_4320
+################################################################################
+FAILED TO RECOVER 035_4320
+
+################################################################################
+sharks2: 036_2156
+################################################################################
+dataset=sharks2 name=036_2156 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.192 score_before=0.192 cnr_before=3.341 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.090 cnr_after=3.663
+
+################################################################################
+sharks2: 037_4294
+################################################################################
+dataset=sharks2 name=037_4294 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.571 score_before=0.571 cnr_before=3.734 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.051 cnr_after=2.381
+
+################################################################################
+sharks2: 038_7652
+################################################################################
+dataset=sharks2 name=038_7652 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.110 score_before=0.110 cnr_before=3.802 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.800
+
+################################################################################
+sharks2: 039_2132
+################################################################################
+dataset=sharks2 name=039_2132 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.562 score_before=0.562 cnr_before=3.690 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.965
+
+################################################################################
+sharks2: 040_7666
+################################################################################
+dataset=sharks2 name=040_7666 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.367 score_before=0.367 cnr_before=3.718 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.709
+
+################################################################################
+sharks2: 041_4334
+################################################################################
+FAILED TO RECOVER 041_4334
+
+################################################################################
+sharks2: 042_7674
+################################################################################
+dataset=sharks2 name=042_7674 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.252 score_before=0.252 cnr_before=3.767 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.499
+
+################################################################################
+sharks2: 043_2152
+################################################################################
+dataset=sharks2 name=043_2152 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.606 score_before=0.606 cnr_before=3.525 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.469
+
+################################################################################
+sharks2: 044_4276
+################################################################################
+dataset=sharks2 name=044_4276 step=3 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.531 score_before=0.531 cnr_before=5.001 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.058 cnr_after=3.377
+
+################################################################################
+sharks2: 045_1106
+################################################################################
+dataset=sharks2 name=045_1106 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.652 score_before=0.652 cnr_before=0.849 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.237 score_after=0.237 cnr_after=1.230
+
+################################################################################
+sharks2: 046_4272
+################################################################################
+dataset=sharks2 name=046_4272 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.468 score_before=0.468 cnr_before=5.431 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.661
+
+################################################################################
+sharks2: 047_2362
+################################################################################
+dataset=sharks2 name=047_2362 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.654 score_before=0.654 cnr_before=3.964 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=4.433
+
+################################################################################
+sharks2: 048_3556
+################################################################################
+dataset=sharks2 name=048_3556 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.545 score_before=0.545 cnr_before=2.907 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.515
+
+################################################################################
+sharks2: 049_3502
+################################################################################
+dataset=sharks2 name=049_3502 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.651 score_before=0.651 cnr_before=3.305 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.593
+
+################################################################################
+sharks2: 050_3536
+################################################################################
+dataset=sharks2 name=050_3536 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.567 score_before=0.567 cnr_before=1.894 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.352
+
+################################################################################
+sharks2: 051_3570
+################################################################################
+dataset=sharks2 name=051_3570 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.373 score_before=0.373 cnr_before=3.358 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.846
+
+################################################################################
+sharks2: 052_4268
+################################################################################
+dataset=sharks2 name=052_4268 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.537 score_before=0.537 cnr_before=4.995 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.219
+
+################################################################################
+sharks2: 053_1836
+################################################################################
+dataset=sharks2 name=053_1836 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.332 score_before=0.332 cnr_before=1.911 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.438 score_after=0.438 cnr_after=3.267
+
+################################################################################
+sharks2: 054_7614
+################################################################################
+dataset=sharks2 name=054_7614 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.791 score_before=0.791 cnr_before=4.227 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.124 score_after=0.124 cnr_after=2.313
+
+################################################################################
+sharks2: 055_3564
+################################################################################
+dataset=sharks2 name=055_3564 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.386 score_before=0.386 cnr_before=3.239 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.507
+
+################################################################################
+sharks2: 056_4364
+################################################################################
+dataset=sharks2 name=056_4364 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.789 score_before=0.789 cnr_before=4.362 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.212
+
+################################################################################
+sharks2: 057_3528
+################################################################################
+dataset=sharks2 name=057_3528 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.293 score_before=0.293 cnr_before=3.274 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.468
+
+################################################################################
+sharks2: 058_1860
+################################################################################
+dataset=sharks2 name=058_1860 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.416 score_before=0.416 cnr_before=1.686 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.516 score_after=0.516 cnr_after=3.164
+
+################################################################################
+sharks2: 059_2572
+################################################################################
+FAILED TO RECOVER 059_2572
+
+################################################################################
+sharks2: 060_4260
+################################################################################
+dataset=sharks2 name=060_4260 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.714 score_before=0.714 cnr_before=4.500 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.086 cnr_after=3.042
+
+################################################################################
+sharks2: 061_3474
+################################################################################
+dataset=sharks2 name=061_3474 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.522 score_before=0.522 cnr_before=3.790 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.471
+
+################################################################################
+sharks2: 062_1100
+################################################################################
+dataset=sharks2 name=062_1100 step=2 objects=1 detections_before=0 matched_before=0 recall_before=0.000 precision_before=nan conf_before=nan score_before=0.000 cnr_before=0.719 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=0.886
+
+################################################################################
+sharks2: 063_2108
+################################################################################
+dataset=sharks2 name=063_2108 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.235 score_before=0.235 cnr_before=1.624 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.414 score_after=0.414 cnr_after=2.957
+
+################################################################################
+sharks2: 064_786
+################################################################################
+dataset=sharks2 name=064_786 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.756 score_before=0.756 cnr_before=3.363 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.309 score_after=0.309 cnr_after=1.732
+
+################################################################################
+sharks2: 065_2104
+################################################################################
+dataset=sharks2 name=065_2104 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.299 score_before=0.299 cnr_before=1.694 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.554 score_after=0.554 cnr_after=2.964
+
+################################################################################
+sharks2: 066_3178
+################################################################################
+dataset=sharks2 name=066_3178 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.742 score_before=0.742 cnr_before=3.154 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.337 score_after=0.337 cnr_after=1.622
+
+################################################################################
+sharks2: 067_3472
+################################################################################
+dataset=sharks2 name=067_3472 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.375 score_before=0.375 cnr_before=4.005 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.352
+
+################################################################################
+sharks2: 068_3468
+################################################################################
+dataset=sharks2 name=068_3468 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.517 score_before=0.517 cnr_before=4.046 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.413
+
+################################################################################
+sharks2: 069_4256
+################################################################################
+dataset=sharks2 name=069_4256 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.614 score_before=0.614 cnr_before=4.953 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=3.036
+
+################################################################################
+sharks2: 070_2348
+################################################################################
+dataset=sharks2 name=070_2348 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.691 score_before=0.691 cnr_before=3.754 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.184 score_after=0.184 cnr_after=3.939
+
+################################################################################
+sharks2: 071_2536
+################################################################################
+FAILED TO RECOVER 071_2536
+
+################################################################################
+sharks2: 072_2526
+################################################################################
+FAILED TO RECOVER 072_2526
+
+################################################################################
+sharks2: 073_2534
+################################################################################
+dataset=sharks2 name=073_2534 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.666 score_before=0.666 cnr_before=3.868 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.178 score_after=0.178 cnr_after=2.538
+
+################################################################################
+sharks2: 074_4432
+################################################################################
+FAILED TO RECOVER 074_4432
+
+################################################################################
+sharks2: 075_4500
+################################################################################
+dataset=sharks2 name=075_4500 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.771 score_before=0.771 cnr_before=3.270 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.494
+
+################################################################################
+sharks2: 076_2218
+################################################################################
+dataset=sharks2 name=076_2218 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.746 score_before=0.746 cnr_before=3.704 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.070 cnr_after=2.502
+
+################################################################################
+sharks2: 077_4480
+################################################################################
+FAILED TO RECOVER 077_4480
+
+################################################################################
+sharks2: 078_4464
+################################################################################
+dataset=sharks2 name=078_4464 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.655 score_before=0.655 cnr_before=3.314 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.396
+
+################################################################################
+sharks2: 079_2548
+################################################################################
+dataset=sharks2 name=079_2548 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.796 score_before=0.796 cnr_before=3.607 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.813
+
+################################################################################
+sharks2: 080_7422
+################################################################################
+dataset=sharks2 name=080_7422 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.757 score_before=0.757 cnr_before=3.153 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.073 cnr_after=2.323
+
+################################################################################
+sharks2: 081_4388
+################################################################################
+dataset=sharks2 name=081_4388 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.657 score_before=0.657 cnr_before=2.850 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.094 cnr_after=2.273
+
+################################################################################
+sharks2: 082_7420
+################################################################################
+dataset=sharks2 name=082_7420 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.795 score_before=0.795 cnr_before=3.226 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.129 score_after=0.129 cnr_after=2.364
+
+################################################################################
+sharks2: 083_7586
+################################################################################
+dataset=sharks2 name=083_7586 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.747 score_before=0.747 cnr_before=3.848 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=1.906
+
+################################################################################
+sharks2: 084_7604
+################################################################################
+dataset=sharks2 name=084_7604 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.777 score_before=0.777 cnr_before=4.402 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.639
+
+################################################################################
+sharks2: 085_680
+################################################################################
+dataset=sharks2 name=085_680 step=2 objects=1 detections_before=0 matched_before=0 recall_before=0.000 precision_before=nan conf_before=nan score_before=0.000 cnr_before=2.571 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.771
+
+################################################################################
+sharks2: 086_3066
+################################################################################
+dataset=sharks2 name=086_3066 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.682 score_before=0.682 cnr_before=3.139 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.129 score_after=0.129 cnr_after=1.941
+
+################################################################################
+sharks2: 087_6660
+################################################################################
+dataset=sharks2 name=087_6660 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.690 score_before=0.690 cnr_before=0.927 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.289 score_after=0.289 cnr_after=1.075
+
+################################################################################
+sharks2: 088_7418
+################################################################################
+dataset=sharks2 name=088_7418 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.767 score_before=0.767 cnr_before=3.475 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.066 cnr_after=2.470
+
+################################################################################
+sharks2: 089_7302
+################################################################################
+dataset=sharks2 name=089_7302 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.657 score_before=0.657 cnr_before=3.820 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.079 cnr_after=2.705
+
+################################################################################
+sharks2: 090_7296
+################################################################################
+dataset=sharks2 name=090_7296 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.630 score_before=0.630 cnr_before=4.170 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.262 score_after=0.262 cnr_after=2.719
+
+################################################################################
+sharks2: 091_7350
+################################################################################
+dataset=sharks2 name=091_7350 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.656 score_before=0.656 cnr_before=3.198 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.394
+
+################################################################################
+sharks2: 092_7318
+################################################################################
+dataset=sharks2 name=092_7318 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.562 score_before=0.562 cnr_before=3.778 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.087 cnr_after=2.182
+
+################################################################################
+sharks2: 093_7362
+################################################################################
+dataset=sharks2 name=093_7362 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.475 score_before=0.475 cnr_before=3.326 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.099 cnr_after=2.637
+
+################################################################################
+sharks2: 094_7324
+################################################################################
+dataset=sharks2 name=094_7324 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.645 score_before=0.645 cnr_before=3.667 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.207 score_after=0.207 cnr_after=2.661
+
+################################################################################
+sharks2: 095_7366
+################################################################################
+dataset=sharks2 name=095_7366 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.750 score_before=0.750 cnr_before=3.340 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.259 score_after=0.259 cnr_after=2.570
+
+################################################################################
+sharks2: 096_2062
+################################################################################
+dataset=sharks2 name=096_2062 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.528 score_before=0.528 cnr_before=1.696 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.078 cnr_after=3.323
+
+################################################################################
+sharks2: 097_7396
+################################################################################
+dataset=sharks2 name=097_7396 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.723 score_before=0.723 cnr_before=3.206 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.230 score_after=0.230 cnr_after=2.521
+
+################################################################################
+sharks2: 098_2052
+################################################################################
+dataset=sharks2 name=098_2052 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.387 score_before=0.387 cnr_before=2.002 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.294 score_after=0.294 cnr_after=3.466
+
+################################################################################
+sharks2: 099_7374
+################################################################################
+dataset=sharks2 name=099_7374 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.737 score_before=0.737 cnr_before=3.174 detections_after=1 matched_after=1 recall_after=1.000 precision_after=1.000 conf_after=0.340 score_after=0.340 cnr_after=2.525
+
+################################################################################
+sharks2: 100_7314
+################################################################################
+dataset=sharks2 name=100_7314 step=2 objects=1 detections_before=1 matched_before=1 recall_before=1.000 precision_before=1.000 conf_before=0.723 score_before=0.723 cnr_before=3.688 detections_after=0 matched_after=0 recall_after=0.000 precision_after=nan conf_after=nan score_after=0.000 cnr_after=2.701
+
+sharks2
+score           before     after    improved
+detections       1.000     0.462        0/91
+recall           0.978     0.462        0/91
+precision        0.993     1.000        1/42
+conf             0.607     0.274        5/42
+score            0.594     0.141        5/91
+cnr              3.371     2.692       19/91
+scores: dataset-research/raw-results/sharks2/sharks2_detection.csv
+
+Process finished with exit code 0
