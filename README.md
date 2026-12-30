@@ -11,6 +11,15 @@ A Python implementation of Sea-thru (Akkaynak & Treibitz, CVPR 2019), tested in 
 
 [`docs/`](docs/) folder holds the full report, *report.pdf*, and the presentation slides (PPTX).
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2e77563a-8b60-4774-b24f-857bf4659517" width="100%"
+       alt="Underwater coral scene before (left) and after (right) Sea-thru" />
+  <br>
+  <em>Scene T_S04910. Left: the linear input image, shown without brightening. Right: the Sea-thru result.<br>
+  Original image: Sea-thru dataset, D. Akkaynak and T. Treibitz, CC BY-NC-SA 4.0. Resized and placed side by side.</em>
+</p>
+
 ## Project layout
 
 ```
