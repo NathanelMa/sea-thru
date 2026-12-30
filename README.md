@@ -1,4 +1,4 @@
-# Underwater Image enhancement: Removing water from underwater images using Sea-Thru method (unofficial)
+# Underwater Image Enhancement: Removing water from underwater images using Sea-Thru method (unofficial)
 
 Course project, Tel-Hai University. NathanEl Mark, December 2026.
 
@@ -56,12 +56,12 @@ Run these commands from the `project/` folder.
 ```bash
 python main.py --help                                     # every argument and its default
 python main.py --names T_S04910 --scale .25               # one scene, resized by ~25, show output and eval
-python main.py --scale .5                                 # all dateset, half of images size, show output and eval
-python main.py                                            # all dateset, no resized, show output and eval
+python main.py --scale .5                                 # all dataset images, half size, show output and eval
+python main.py                                            # all dataset images, default size (0.2), show output and eval
 python main.py --no-show --export                         # every scene, save the results to dataset_sea_thru/results/
 ```
 
-- `--scale S` resizes each image and its range map to `S` of the range map's grid before Sea-thru. The default is 0.2. use 1 for full size, which is slower. The resize uses area interpolation (`cv2.INTER_AREA`): each output pixel is the average of the input pixels it covers. In the range map, an output pixel that covers an invalid range is invalid.
+- `--scale S` resizes each image and its range map to `S` of the range map's grid before Sea-thru. The default is 0.2. Use 1 for full size, which is slower. The resize uses area interpolation (`cv2.INTER_AREA`): each output pixel is the average of the input pixels it covers. In the range map, an output pixel that covers an invalid range is invalid.
 - `--no-evaluate` skips ψ. `--verbose` prints the fitted coefficients. `--diagnostics` plots the fits.
 
 For each image, the console prints ψ̄ (Eq. 18 of the paper) for the raw and the recovered image, one row per chart. ψ of a gray patch is the angle, in degrees, between its RGB (the median of a 5 × 5 window at its centre) and pure grey (1, 1, 1); ψ̄ is the mean over the chart's six grey patches. Lower is better, and 0 is perfect. The charts' positions are read from `charts.json`. A chart whose patches are too small for the 5 × 5 window at the chosen scale gives NaN.
@@ -116,8 +116,25 @@ python dataset_research/make_range_maps.py --csv dataset_research/sharks1/range_
 This is an unofficial implementation of Sea-thru, written for a course project. It is not affiliated with
 or endorsed by the paper's authors.
 
-## Data and weights (not included)
-- Sea-thru dataset (D1-D5): download it from the authors' page and place it in `dataset_sea_thru/`
-  (licence CC BY-NC-SA 4.0).
-- sharks1: Kaggle Drone Shark Detection Dataset. sharks2: Roboflow Universe (CC BY 4.0). See Credits.
-- YOLOE weights and the MobileCLIP text encoder download automatically on first use.
+## Licence
+
+The `LICENSE` file covers only the source code in this repository. It does not cover the datasets, the images
+or the model weights, which belong to their authors and keep their own licences.
+
+Part 2 uses [Ultralytics](https://github.com/ultralytics/ultralytics) YOLOE, which is licensed under AGPL-3.0.
+
+## Data and weights
+
+I do not own the images or the Sea-thru range maps in this repository. They are included only so that the course
+project can be graded, and will be removed after grading. Please download them from the original sources, and do
+not reuse them from here. The same applies to the recovered images made from them.
+
+- **Sea-thru dataset (D1-D5):** images and range maps by D. Akkaynak and T. Treibitz, licence CC BY-NC-SA 4.0.
+  Source: https://viseaon.haifa.ac.il/datasets. Place it in `dataset_sea_thru/`.
+- **sharks1:** Kaggle Drone Shark Detection Dataset. All rights remain with its authors. Changes made here:
+  converted to linear 16-bit.
+- **sharks2:** Roboflow Universe, UAV Shark Detection v1, licence CC BY 4.0. Changes made here: cropped and
+  converted to linear 16-bit.
+- **Weights:** the YOLOE weights and the MobileCLIP text encoder download automatically on first use.
+
+Links to both shark datasets are in the Credits.
